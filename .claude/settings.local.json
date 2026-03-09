@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install leaflet react-leaflet @types/leaflet)",
+      "Bash(npx tsc --noEmit)"
+    ]
+  }
+}
